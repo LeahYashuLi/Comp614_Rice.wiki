@@ -10,3 +10,5 @@ Extending this clock to negative numbers, what is -9 % 12? To compute this, we c
 
 
 Now, let's return to our original example: -9 % 4. Since we're now doing arithmetic modulus 4 rather than modulus 12, we need to imagine that we have a circle with 4 lines on it, labeled (going in clockwise order) 0, 1, 2, and 3. To compute -9 % 4, we start at the 0 and go 9 ticks counter-clockwise. This takes us through the following positions: 3, 2, 1, 0, 3, 2, 1, 0, and then finally 3: our result. 
+
+eg2: -8%3=1
