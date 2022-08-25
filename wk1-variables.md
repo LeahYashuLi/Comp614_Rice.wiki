@@ -1,9 +1,9 @@
-#Rule:
+# Rule:
 1.reusable 
 2.start with a letter 
 3.followed by letters/numbers/underscore
 
-#Good names should be:
+# Good names should be:
 -meaningful
 -at least 3 characters
 -separate words with _ 
@@ -12,7 +12,7 @@ eg:bill_age,my_age
 
 = assignment operator 
 
-#add clarity !
+# add clarity !
 
 ```
 # Variables name values
