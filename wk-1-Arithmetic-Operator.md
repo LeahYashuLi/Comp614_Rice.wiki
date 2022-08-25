@@ -6,4 +6,7 @@ When we discuss hours on the clock -- assuming that we're using standard time ra
 
 Extending this clock to negative numbers, what is -9 % 12? To compute this, we can think of the clock hands as moving counter-clockwise rather than clockwise. If we start at 12 and move counter-clockwise by 9, we end up at 3. Therefore, -9 % 12 yields 3. If we want to compute -15 % 12, we need to go another 6 hours counter-clockwise, which leaves us at 9.
 
+![image](https://user-images.githubusercontent.com/112045381/186765794-38c9bb94-2671-46e7-91bc-7d3fe50982cf.png)
+
+
 Now, let's return to our original example: -9 % 4. Since we're now doing arithmetic modulus 4 rather than modulus 12, we need to imagine that we have a circle with 4 lines on it, labeled (going in clockwise order) 0, 1, 2, and 3. To compute -9 % 4, we start at the 0 and go 9 ticks counter-clockwise. This takes us through the following positions: 3, 2, 1, 0, 3, 2, 1, 0, and then finally 3: our result. 
